@@ -1,0 +1,5 @@
+ultralytics
+opencv-python-headless
+gradio>=6.0.0
+numpy
+pandas
